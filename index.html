@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="K Nithin - Premium Full Stack & Web Developer Portfolio. Showcasing cutting-edge web applications, UI/UX designs, and technical skills with premium futuristic aesthetics.">
+    <title>K Nithin | Premium Full Stack & Web Developer Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Preloader Screen -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <span class="logo-text">K<span class="glow-dot">N</span></span>
+            </div>
+            <div class="preloader-spinner-container">
+                <div class="preloader-spinner"></div>
+                <div class="preloader-spinner-inner"></div>
+            </div>
+            <div class="loading-stats">
+                <span class="loading-text">INITIALIZING SYSTEMS...</span>
+                <span id="loading-percentage" class="loading-percentage">0%</span>
+            </div>
+            <div class="loading-bar-wrapper">
+                <div id="loading-bar-fill" class="loading-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor Glows -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-outline" id="cursor-outline"></div>
+
+    <!-- Dynamic Canvas Particle Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Global Background Glow Bleeds -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Premium Floating Glass Navbar -->
+    <header class="glass-navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" id="nav-logo">
+                <span class="logo-symbol">&lt;</span>
+                <span class="logo-name">NITHIN</span>
+                <span class="logo-symbol">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active"><i class="fa-solid fa-house nav-icon"></i><span>Home</span></a></li>
+                    <li><a href="#about" class="nav-link"><i class="fa-solid fa-user nav-icon"></i><span>About</span></a></li>
+                    <li><a href="#skills" class="nav-link"><i class="fa-solid fa-code nav-icon"></i><span>Skills</span></a></li>
+                    <li><a href="#projects" class="nav-link"><i class="fa-solid fa-cubes nav-icon"></i><span>Projects</span></a></li>
+                    <li><a href="#timeline" class="nav-link"><i class="fa-solid fa-timeline nav-icon"></i><span>Timeline</span></a></li>
+                    <li><a href="#achievements" class="nav-link"><i class="fa-solid fa-trophy nav-icon"></i><span>Achievements</span></a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope nav-icon"></i><span>Contact</span></a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn-nav-cta">Hire Me</a>
+                <button class="nav-hamburger" id="nav-toggle" aria-label="Toggle Menu">
+                    <span class="bar bar-1"></span>
+                    <span class="bar bar-2"></span>
+                    <span class="bar bar-3"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="content-wrapper">
+
+        <!-- 1. HERO SECTION -->
+        <section id="home" class="hero-section section-padding">
+            <div class="container hero-container">
+                <div class="hero-info" data-reveal="fade-right">
+                    <div class="status-tag">
+                        <span class="status-pulse"></span>
+                        <span class="status-text">AVAILABLE FOR FRESH OPPORTUNITIES</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Hi, I'm <br>
+                        <span class="gradient-text text-glow">K Nithin</span>
+                    </h1>
+                    
+                    <div class="typing-container">
+                        <span class="typing-static">I am a </span>
+                        <span id="typing-text" class="typing-dynamic gradient-text-alt"></span>
+                        <span class="typing-cursor">|</span>
+                    </div>
+
+                    <p class="hero-description">
+                        An ambitious Full Stack Developer specializing in crafting next-generation, high-performance web applications. Focused on seamless frontend architectures, intuitive UI/UX, and complex JavaScript workflows.
+                    </p>
+
+                    <!-- Mini Dash Metrics (Hero Stats) -->
+                    <div class="hero-stats-panel glass-card">
+                        <div class="stat-item">
+                            <span class="stat-code">&lt;DEV&gt;</span>
+                            <span class="stat-label">Main Stack</span>
+                            <span class="stat-val">MERN / JavaScript</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-code">[LOC]</span>
+                            <span class="stat-label">Based in</span>
+                            <span class="stat-val">India</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-code">/*UX*/</span>
+                            <span class="stat-label">Focus</span>
+                            <span class="stat-val">Responsive UI</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn-primary"><i class="fa-solid fa-arrow-right"></i> View Projects</a>
+                        <a href="./resume.pdf" class="btn-secondary" download><i class="fa-solid fa-download"></i> Download Resume</a>
+                        <a href="#contact" class="btn-tertiary">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual" data-reveal="fade-left">
+                    <div class="visual-wrapper">
+                        <!-- Hologram Glowing Ring Portal -->
+                        <div class="hologram-ring ring-1"></div>
+                        <div class="hologram-ring ring-2"></div>
+                        <div class="hologram-ring ring-3"></div>
+                        
+                        <!-- Premium Dashboard Frame Avatar Card -->
+                        <div class="avatar-card glass-card">
+                            <div class="card-header">
+                                <div class="header-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="header-title">profile_system.sh</span>
+                            </div>
+                            
+                            <div class="card-body">
+                                <div class="avatar-image-container">
+                                    <!-- Futuristic Avatar AI Portrait with overlay systems -->
+                                    <img src="profile_avatar.png" alt="K Nithin Profile Avatar" class="profile-avatar-img">
+                                    <div class="scanning-beam"></div>
+                                    <div class="grid-overlay"></div>
+                                </div>
+                                
+                                <div class="avatar-info">
+                                    <span class="avatar-code">ID: KN-99827</span>
+                                    <span class="avatar-role">CORE_CORE: FULL_STACK</span>
+                                    <div class="avatar-grid-data">
+                                        <div class="data-block">
+                                            <span class="data-label">MEM_LOAD</span>
+                                            <span class="data-bar"><span class="data-fill" style="width: 88%"></span></span>
+                                        </div>
+                                        <div class="data-block">
+                                            <span class="data-label">COFFEE_IN</span>
+                                            <span class="data-bar"><span class="data-fill" style="width: 95%"></span></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Tech Coordinates Overlays -->
+                            <div class="tech-coords top-left">X: 20.443</div>
+                            <div class="tech-coords top-right">Y: 99.124</div>
+                            <div class="tech-coords bottom-left">SEC: ACTIVE</div>
+                            <div class="tech-coords bottom-right">SYS: OK</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About Section">
+                <span class="mouse-icon">
+                    <span class="wheel"></span>
+                </span>
+                <span class="scroll-arrow"><i class="fa-solid fa-angle-down"></i></span>
+            </a>
+        </section>
+
+
+        <!-- 2. ABOUT SECTION -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header" data-reveal="fade-up">
+                    <span class="section-subtitle">&lt;// 01. INTRODUCING MYSELF&gt;</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-content" data-reveal="fade-right">
+                        <div class="terminal-text-block glass-card">
+                            <div class="terminal-header">
+                                <i class="fa-solid fa-terminal"></i>
+                                <span>about_nithin.log</span>
+                            </div>
+                            <div class="terminal-body">
+                                <p class="line"><span class="terminal-prompt">nitin@portfolio ~ %</span> cat summary.txt</p>
+                                <p class="response">
+                                    I am an enthusiastic, self-motivated software developer with a strong passion for solving technical puzzles and building elegant client experiences. With modern JavaScript architectures and responsive designs as my primary toolset, I love transforming complex server models into smooth, functional visual realities.
+                                </p>
+                                <p class="line"><span class="terminal-prompt">nitin@portfolio ~ %</span> cat career_goals.sh</p>
+                                <p class="response">
+                                    My goal is to continuously push the limits of frontend capability—creating interactive 3D elements, clean UI workflows, and super-optimized codebases. I aim to grow into an architecture specialist, bridging complex data layers with award-winning UX layouts.
+                                </p>
+                                <p class="line"><span class="terminal-prompt">nitin@portfolio ~ %</span> cat driving_passion.log</p>
+                                <p class="response">
+                                    What drives me? The thrill of writing code that works beautifully on any device. I live for clean designs, pixel-perfect responsiveness, and smooth, responsive micro-interactions that make applications feel alive.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-stats-container" data-reveal="fade-left">
+                        <div class="about-dashboard glass-card">
+                            <div class="dashboard-header">
+                                <h3><i class="fa-solid fa-chart-simple text-glow"></i> Development Metrics</h3>
+                                <span class="badge-live">LIVE MONITOR</span>
+                            </div>
+                            <div class="dashboard-stats-grid">
+                                <div class="db-stat-card">
+                                    <div class="db-icon-wrap"><i class="fa-solid fa-folder-open"></i></div>
+                                    <span class="db-stat-num counter" data-target="25">0</span>
+                                    <span class="db-stat-label">Projects Completed</span>
+                                </div>
+                                <div class="db-stat-card">
+                                    <div class="db-icon-wrap"><i class="fa-solid fa-code-fork"></i></div>
+                                    <span class="db-stat-num counter" data-target="1500">0</span>
+                                    <span class="db-stat-label">GitHub Commits</span>
+                                </div>
+                                <div class="db-stat-card">
+                                    <div class="db-icon-wrap"><i class="fa-solid fa-mug-hot"></i></div>
+                                    <span class="db-stat-num counter" data-target="320">0</span>
+                                    <span class="db-stat-label">Coffee Cups</span>
+                                </div>
+                                <div class="db-stat-card">
+                                    <div class="db-icon-wrap"><i class="fa-solid fa-clock"></i></div>
+                                    <span class="db-stat-num counter" data-target="180">0</span>
+                                    <span class="db-stat-label">Hours / Month</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 3. SKILLS SECTION -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header" data-reveal="fade-up">
+                    <span class="section-subtitle">&lt;// 02. MY CAPABILITIES&gt;</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- HTML5 -->
+                    <div class="skill-card glass-card" data-reveal="fade-up">
+                        <div class="skill-card-glow" style="--skill-color: #ff5722;"></div>
+                        <div class="skill-info">
+                            <div class="skill-icon-title">
+                                <i class="fa-brands fa-html5 skill-icon" style="color: #ff5722;"></i>
+                                <h3 class="skill-title">HTML5</h3>
+                            </div>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <p class="skill-desc">Semantic elements, SEO optimization, and standard web structures.</p>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--fill-width: 95%; background: linear-gradient(90deg, #ff5722, #ff8a65);"></div>
+                        </div>
+                    </div>
+
+                    <!-- CSS3 -->
+                    <div class="skill-card glass-card" data-reveal="fade-up" data-delay="100">
+                        <div class="skill-card-glow" style="--skill-color: #2196f3;"></div>
+                        <div class="skill-info">
+                            <div class="skill-icon-title">
+                                <i class="fa-brands fa-css3-alt skill-icon" style="color: #2196f3;"></i>
+                                <h3 class="skill-title">CSS3 & Styling</h3>
+                            </div>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <p class="skill-desc">Flexbox, Grid systems, Animations, Transitions, and Custom properties.</p>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--fill-width: 90%; background: linear-gradient(90deg, #2196f3, #64b5f6);"></div>
+                        </div>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div class="skill-card glass-card" data-reveal="fade-up" data-delay="200">
+                        <div class="skill-card-glow" style="--skill-color: #ffdf00;"></div>
+                        <div class="skill-info">
+                            <div class="skill-icon-title">
+                                <i class="fa-brands fa-js skill-icon" style="color: #ffdf00;"></i>
+                                <h3 class="skill-title">JavaScript (ES6+)</h3>
+                            </div>
+                            <span class="skill-percentage">88%</span>
+                        </div>
+                        <p class="skill-desc">Asynchronous operations, DOM manipulation, OOP patterns, and APIs.</p>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--fill-width: 88%; background: linear-gradient(90deg, #ffdf00, #ffe57f);"></div>
+                        </div>
+                    </div>
+
+                    <!-- React -->
+                    <div class="skill-card glass-card" data-reveal="fade-up" data-delay="300">
+                        <div class="skill-card-glow" style="--skill-color: #00d8ff;"></div>
+                        <div class="skill-info">
+                            <div class="skill-icon-title">
+                                <i class="fa-brands fa-react skill-icon" style="color: #00d8ff;"></i>
+                                <h3 class="skill-title">React</h3>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <p class="skill-desc">Hooks, State management, Component modularity, and Single Page Architecture.</p>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--fill-width: 85%; background: linear-gradient(90deg, #00d8ff, #80e8ff);"></div>
+                        </div>
+                    </div>
+
+                    <!-- GitHub & Git -->
+                    <div class="skill-card glass-card" data-reveal="fade-up" data-delay="400">
+                        <div class="skill-card-glow" style="--skill-color: #ffffff;"></div>
+                        <div class="skill-info">
+                            <div class="skill-icon-title">
+                                <i class="fa-brands fa-github skill-icon" style="color: #ffffff;"></i>
+                                <h3 class="skill-title">Git & GitHub</h3>
+                            </div>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <p class="skill-desc">Version control, branch management, collaboration work, and pull workflows.</p>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--fill-width: 90%; background: linear-gradient(90deg, #e0e0e0, #ffffff);"></div>
+                        </div>
+                    </div>
+
+                    <!-- Responsive Design -->
+                    <div class="skill-card glass-card" data-reveal="fade-up" data-delay="500">
+                        <div class="skill-card-glow" style="--skill-color: #4caf50;"></div>
+                        <div class="skill-info">
+                            <div class="skill-icon-title">
+                                <i class="fa-solid fa-mobile-screen skill-icon" style="color: #4caf50;"></i>
+                                <h3 class="skill-title">Responsive Design</h3>
+                            </div>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <p class="skill-desc">Mobile-first layouts, adaptive assets, and comprehensive device compatibility.</p>
+                        <div class="skill-bar-track">
+                            <div class="skill-bar-fill" style="--fill-width: 95%; background: linear-gradient(90deg, #4caf50, #81c784);"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 4. PROJECTS SECTION -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header" data-reveal="fade-up">
+                    <span class="section-subtitle">&lt;// 03. MY PROJECTS IN ACTION&gt;</span>
+                    <h2 class="section-title">Selected Projects</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- Projects Filter Control -->
+                <div class="project-tabs" data-reveal="fade-up">
+                    <button class="project-tab active" data-filter="all">All Projects</button>
+                    <button class="project-tab" data-filter="dev">Development</button>
+                    <button class="project-tab" data-filter="uiux">UI/UX Designs</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-item dev glass-card" data-reveal="zoom-in">
+                        <div class="project-header-bar">
+                            <div class="circle-group">
+                                <span class="circle-dot"></span>
+                                <span class="circle-dot"></span>
+                            </div>
+                            <span class="project-class">SHOPPING_STORE</span>
+                        </div>
+                        <div class="project-image-slot">
+                            <!-- Visual design of E-Commerce Store -->
+                            <div class="project-vector-mock ecom-mock">
+                                <div class="ecom-header">
+                                    <span class="brand"><i class="fa-solid fa-bag-shopping"></i> TechShop</span>
+                                    <span class="cart-count"><i class="fa-solid fa-cart-shopping"></i> 3</span>
+                                </div>
+                                <div class="product-grid-mock">
+                                    <div class="prod-item">
+                                        <div class="prod-pic"><i class="fa-solid fa-laptop"></i></div>
+                                        <span class="prod-price">$999</span>
+                                    </div>
+                                    <div class="prod-item">
+                                        <div class="prod-pic active"><i class="fa-solid fa-headphones"></i></div>
+                                        <span class="prod-price">$199</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">E-Commerce Shopping Platform</h3>
+                            <p class="project-description">
+                                A fully featured online storefront application. Includes dynamic product categories, real-time shopping cart calculation drawers, interactive checkout forms, and simulated payment handshakes.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS Grid</span>
+                                <span class="tag">JavaScript ES6</span>
+                                <span class="tag">LocalStorage API</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/k-nithin-867417334" class="btn-project-secondary" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+                                <a href="#" class="btn-project-primary" onclick="alert('This demonstrates a highly responsive e-commerce storefront app built by K Nithin.'); return false;"><i class="fa-solid fa-eye"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-item dev glass-card" data-reveal="zoom-in" data-delay="100">
+                        <div class="project-header-bar">
+                            <div class="circle-group">
+                                <span class="circle-dot"></span>
+                                <span class="circle-dot"></span>
+                            </div>
+                            <span class="project-class">PORTFOLIO_CORE</span>
+                        </div>
+                        <div class="project-image-slot">
+                            <!-- Visual Design Portfolio -->
+                            <div class="project-vector-mock portfolio-mock">
+                                <div class="mock-grid">
+                                    <div class="mock-nav"></div>
+                                    <div class="mock-hero">
+                                        <div class="mock-text-line wide"></div>
+                                        <div class="mock-text-line short"></div>
+                                        <div class="mock-btn"></div>
+                                    </div>
+                                    <div class="mock-card-row">
+                                        <div class="mock-card"></div>
+                                        <div class="mock-card"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Futuristic Portfolio Website</h3>
+                            <p class="project-description">
+                                A personal developer hub designed to maximize visual WOW factor. Includes responsive CSS grid layouts, Canvas background trackers, glassmorphic elements, and scroll reveal hooks.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Vanilla HTML</span>
+                                <span class="tag">Modern CSS</span>
+                                <span class="tag">Canvas API</span>
+                                <span class="tag">ScrollReveal</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/k-nithin-867417334" class="btn-project-secondary" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+                                <a href="#home" class="btn-project-primary"><i class="fa-solid fa-eye"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-item dev glass-card" data-reveal="zoom-in" data-delay="200">
+                        <div class="project-header-bar">
+                            <div class="circle-group">
+                                <span class="circle-dot"></span>
+                                <span class="circle-dot"></span>
+                            </div>
+                            <span class="project-class">TASK_WORKSPACE</span>
+                        </div>
+                        <div class="project-image-slot">
+                            <!-- Visual design of Kanban Board -->
+                            <div class="project-vector-mock kanban-mock">
+                                <div class="kanban-header">
+                                    <span>Sprint Board</span>
+                                    <span class="add-task-btn">+ Add</span>
+                                </div>
+                                <div class="kanban-columns">
+                                    <div class="kanban-col">
+                                        <div class="col-lbl">TODO</div>
+                                        <div class="mini-task">Layout UI</div>
+                                    </div>
+                                    <div class="kanban-col">
+                                        <div class="col-lbl active">DOING</div>
+                                        <div class="mini-task active">API Route</div>
+                                    </div>
+                                    <div class="kanban-col">
+                                        <div class="col-lbl">DONE</div>
+                                        <div class="mini-task complete">Init Repository</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Interactive Task Manager</h3>
+                            <p class="project-description">
+                                A highly visual productivity workspace for organizing dev timelines. Supports creating custom task cards, drag-and-drop column categorizations, priority indicators, and persistent status saving.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">React Hooks</span>
+                                <span class="tag">JavaScript ES6</span>
+                                <span class="tag">Drag-Drop API</span>
+                                <span class="tag">CSS variables</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/k-nithin-867417334" class="btn-project-secondary" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+                                <a href="#" class="btn-project-primary" onclick="alert('This opens the interactive Kanban task board demonstration.'); return false;"><i class="fa-solid fa-eye"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-item dev glass-card" data-reveal="zoom-in" data-delay="300">
+                        <div class="project-header-bar">
+                            <div class="circle-group">
+                                <span class="circle-dot"></span>
+                                <span class="circle-dot"></span>
+                            </div>
+                            <span class="project-class">WEB_APP_SYS</span>
+                        </div>
+                        <div class="project-image-slot">
+                            <!-- Visual Design Weather / API app -->
+                            <div class="project-vector-mock web-mock">
+                                <div class="web-header">
+                                    <div class="web-url">https://api.weather-tracker</div>
+                                </div>
+                                <div class="web-main">
+                                    <div class="weather-icon-wrapper">
+                                        <i class="fa-solid fa-cloud-bolt lightning-bolt"></i>
+                                    </div>
+                                    <div class="weather-temp">18°C</div>
+                                    <div class="weather-location">London, UK</div>
+                                    <div class="weather-details">
+                                        <span>Hum: 82%</span>
+                                        <span>Wind: 14km/h</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Reactive Weather Center App</h3>
+                            <p class="project-description">
+                                A highly responsive weather forecast search platform. Integrates global city weather APIs, asynchronous promise routines, dynamic theme switches, and animated wind indicators.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">JavaScript ES6</span>
+                                <span class="tag">REST API</span>
+                                <span class="tag">CSS Transitions</span>
+                                <span class="tag">JSON Parsing</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/k-nithin-867417334" class="btn-project-secondary" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+                                <a href="#" class="btn-project-primary" onclick="alert('Weather platform demonstration active.'); return false;"><i class="fa-solid fa-eye"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 5. EXPERIENCE / EDUCATION TIMELINE -->
+        <section id="timeline" class="timeline-section section-padding">
+            <div class="container">
+                <div class="section-header" data-reveal="fade-up">
+                    <span class="section-subtitle">&lt;// 04. MILESTONES & EDUCATION&gt;</span>
+                    <h2 class="section-title">Timeline & Career</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item left" data-reveal="fade-right">
+                        <div class="timeline-marker">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2025 - Present</span>
+                            <h3 class="timeline-title">Freelance Full Stack Developer</h3>
+                            <span class="timeline-subtitle">Self-Employed</span>
+                            <p class="timeline-description">
+                                Working on specialized JavaScript contracts. Deploying responsive landing zones, developing glassmorphism portals, structuring server functions, and ensuring cross-browser speed optimization.
+                            </p>
+                            <div class="timeline-badges">
+                                <span class="badge">NodeJS</span>
+                                <span class="badge">MongoDB</span>
+                                <span class="badge">TailwindCSS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item right" data-reveal="fade-left">
+                        <div class="timeline-marker">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2024 - 2025</span>
+                            <h3 class="timeline-title">Full Stack Web Development Program</h3>
+                            <span class="timeline-subtitle">Technical Institute</span>
+                            <p class="timeline-description">
+                                Undertook advanced developer blueprints encompassing JavaScript systems, asynchronous backend endpoints, responsive DOM structures, database schemas, and clean GitHub team deployments.
+                            </p>
+                            <div class="timeline-badges">
+                                <span class="badge">MERN Stack</span>
+                                <span class="badge">ReactJS</span>
+                                <span class="badge">REST APIs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item left" data-reveal="fade-right">
+                        <div class="timeline-marker">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2023 - 2024</span>
+                            <h3 class="timeline-title">Frontend & Web UI Training</h3>
+                            <span class="timeline-subtitle">Independent Study</span>
+                            <p class="timeline-description">
+                                Deep-dive into client styling practices, building complex CSS transformations, hover frameworks, layout variables, semantic HTML rules, and core responsive designs.
+                            </p>
+                            <div class="timeline-badges">
+                                <span class="badge">HTML5</span>
+                                <span class="badge">CSS3</span>
+                                <span class="badge">ES6 Core</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item right" data-reveal="fade-left">
+                        <div class="timeline-marker">
+                            <i class="fa-solid fa-school"></i>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Completed 2023</span>
+                            <h3 class="timeline-title">Pre-University Technical Education</h3>
+                            <span class="timeline-subtitle">Science & Core Programming</span>
+                            <p class="timeline-description">
+                                Established primary analytical capabilities, focusing on basic algorithmic logic, physics computations, spreadsheet automations, and introduction to core markup structures.
+                            </p>
+                            <div class="timeline-badges">
+                                <span class="badge">Basic Logic</span>
+                                <span class="badge">Data Structures</span>
+                                <span class="badge">Algorithms</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 6. ACHIEVEMENTS SECTION -->
+        <section id="achievements" class="achievements-section section-padding">
+            <div class="container">
+                <div class="section-header" data-reveal="fade-up">
+                    <span class="section-subtitle">&lt;// 05. BADGES OF SUCCESS&gt;</span>
+                    <h2 class="section-title">Achievements & Activity</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="achievements-grid">
+                    <!-- GitHub Activity Card -->
+                    <div class="achievement-card large-activity glass-card" data-reveal="fade-right">
+                        <div class="achievement-header">
+                            <h3><i class="fa-brands fa-github text-glow"></i> GitHub Contribution Activity</h3>
+                            <span class="badge-tech">SYS_MONITOR: ACTIVE</span>
+                        </div>
+                        <p class="achievement-text">
+                            Maintaining standard daily commits, code pushes, and project merges. Below is a mock visual overview of developer consistency across repository grids.
+                        </p>
+                        <!-- Grid mock -->
+                        <div class="github-mock-grid">
+                            <div class="weeks-label">
+                                <span>Mon</span>
+                                <span>Wed</span>
+                                <span>Fri</span>
+                            </div>
+                            <div class="grid-cells-wrapper">
+                                <!-- Generate visual grid columns dynamically via CSS or static premium grid blocks -->
+                                <div class="grid-column">
+                                    <span class="cell lv-1" title="1 commit"></span><span class="cell lv-0"></span><span class="cell lv-2" title="3 commits"></span><span class="cell lv-3" title="6 commits"></span><span class="cell lv-0"></span><span class="cell lv-1" title="1 commit"></span><span class="cell lv-2" title="4 commits"></span>
+                                </div>
+                                <div class="grid-column">
+                                    <span class="cell lv-3" title="8 commits"></span><span class="cell lv-2" title="4 commits"></span><span class="cell lv-0"></span><span class="cell lv-1" title="2 commits"></span><span class="cell lv-4" title="12 commits"></span><span class="cell lv-3" title="7 commits"></span><span class="cell lv-1" title="1 commit"></span>
+                                </div>
+                                <div class="grid-column">
+                                    <span class="cell lv-0"></span><span class="cell lv-3" title="6 commits"></span><span class="cell lv-1" title="1 commit"></span><span class="cell lv-2" title="3 commits"></span><span class="cell lv-0"></span><span class="cell lv-2" title="4 commits"></span><span class="cell lv-3" title="9 commits"></span>
+                                </div>
+                                <div class="grid-column">
+                                    <span class="cell lv-2" title="3 commits"></span><span class="cell lv-4" title="14 commits"></span><span class="cell lv-3" title="7 commits"></span><span class="cell lv-0"></span><span class="cell lv-1" title="1 commit"></span><span class="cell lv-2" title="4 commits"></span><span class="cell lv-0"></span>
+                                </div>
+                                <div class="grid-column">
+                                    <span class="cell lv-1" title="2 commits"></span><span class="cell lv-0"></span><span class="cell lv-3" title="8 commits"></span><span class="cell lv-4" title="15 commits"></span><span class="cell lv-2" title="4 commits"></span><span class="cell lv-0"></span><span class="cell lv-1" title="2 commits"></span>
+                                </div>
+                                <div class="grid-column">
+                                    <span class="cell lv-4" title="11 commits"></span><span class="cell lv-2" title="3 commits"></span><span class="cell lv-1" title="1 commit"></span><span class="cell lv-3" title="7 commits"></span><span class="cell lv-2" title="4 commits"></span><span class="cell lv-3" title="6 commits"></span><span class="cell lv-0"></span>
+                                </div>
+                                <div class="grid-column">
+                                    <span class="cell lv-0"></span><span class="cell lv-1" title="2 commits"></span><span class="cell lv-2" title="3 commits"></span><span class="cell lv-0"></span><span class="cell lv-4" title="13 commits"></span><span class="cell lv-3" title="8 commits"></span><span class="cell lv-2" title="5 commits"></span>
+                                </div>
+                                <div class="grid-column">
+                                    <span class="cell lv-3" title="7 commits"></span><span class="cell lv-4" title="16 commits"></span><span class="cell lv-2" title="4 commits"></span><span class="cell lv-1" title="1 commit"></span><span class="cell lv-0"></span><span class="cell lv-2" title="3 commits"></span><span class="cell lv-3" title="7 commits"></span>
+                                </div>
+                                <div class="grid-column">
+                                    <span class="cell lv-2" title="4 commits"></span><span class="cell lv-0"></span><span class="cell lv-1" title="2 commits"></span><span class="cell lv-3" title="6 commits"></span><span class="cell lv-4" title="12 commits"></span><span class="cell lv-1" title="1 commit"></span><span class="cell lv-0"></span>
+                                </div>
+                                <div class="grid-column">
+                                    <span class="cell lv-1" title="2 commits"></span><span class="cell lv-3" title="8 commits"></span><span class="cell lv-4" title="15 commits"></span><span class="cell lv-2" title="5 commits"></span><span class="cell lv-0"></span><span class="cell lv-3" title="7 commits"></span><span class="cell lv-4" title="11 commits"></span>
+                                </div>
+                                <div class="grid-column">
+                                    <span class="cell lv-4" title="12 commits"></span><span class="cell lv-2" title="4 commits"></span><span class="cell lv-0"></span><span class="cell lv-1" title="2 commits"></span><span class="cell lv-3" title="8 commits"></span><span class="cell lv-0"></span><span class="cell lv-2" title="3 commits"></span>
+                                </div>
+                                <div class="grid-column">
+                                    <span class="cell lv-1" title="1 commit"></span><span class="cell lv-0"></span><span class="cell lv-3" title="7 commits"></span><span class="cell lv-4" title="14 commits"></span><span class="cell lv-2" title="4 commits"></span><span class="cell lv-1" title="2 commits"></span><span class="cell lv-3" title="6 commits"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="github-footer">
+                            <span>Less</span>
+                            <span class="cell lv-0"></span>
+                            <span class="cell lv-1"></span>
+                            <span class="cell lv-2"></span>
+                            <span class="cell lv-3"></span>
+                            <span class="cell lv-4"></span>
+                            <span>More</span>
+                        </div>
+                    </div>
+
+                    <!-- Achievement Cards right Column -->
+                    <div class="achievement-subgrid" data-reveal="fade-left">
+                        <!-- Card 1 -->
+                        <div class="achievement-card glass-card">
+                            <div class="badge-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="achievement-details">
+                                <h4 class="badge-title">Full Stack Developer Credential</h4>
+                                <span class="badge-issuer">Global Coding Institute | 2025</span>
+                                <p class="badge-desc">Awarded after completing 500+ hours of full-scale JS ecosystem engineering.</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="achievement-card glass-card">
+                            <div class="badge-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                            <div class="achievement-details">
+                                <h4 class="badge-title">JavaScript Hackathon finalist</h4>
+                                <span class="badge-issuer">City Dev Meetup | 2024</span>
+                                <p class="badge-desc">Stood in the top 10 for crafting a responsive, API-driven live dashboard in under 12 hours.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 7. CONTACT SECTION -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header" data-reveal="fade-up">
+                    <span class="section-subtitle">&lt;// 06. CONNECT WITH ME&gt;</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left: Social Channels -->
+                    <div class="contact-channels" data-reveal="fade-right">
+                        <div class="channels-card glass-card">
+                            <h3>Let's Collaborate</h3>
+                            <p>Have an exciting opportunity, a complex software task, or just want to talk about JS designs? Drop me a message and I'll respond within 24 hours.</p>
+                            
+                            <div class="channel-items-list">
+                                <!-- Email -->
+                                <a href="mailto:k.nithin.dev@example.com" class="channel-item">
+                                    <div class="channel-icon email"><i class="fa-solid fa-envelope"></i></div>
+                                    <div class="channel-info-details">
+                                        <span class="channel-label">Direct Email</span>
+                                        <span class="channel-value">k.nithin.dev@example.com</span>
+                                    </div>
+                                    <i class="fa-solid fa-arrow-up-right-from-square channel-arrow"></i>
+                                </a>
+
+                                <!-- LinkedIn -->
+                                <a href="https://www.linkedin.com/in/k-nithin-867417334" class="channel-item" target="_blank" rel="noopener">
+                                    <div class="channel-icon linkedin"><i class="fa-brands fa-linkedin-in"></i></div>
+                                    <div class="channel-info-details">
+                                        <span class="channel-label">LinkedIn Connection</span>
+                                        <span class="channel-value">linkedin.com/in/k-nithin-867417334</span>
+                                    </div>
+                                    <i class="fa-solid fa-arrow-up-right-from-square channel-arrow"></i>
+                                </a>
+
+                                <!-- GitHub -->
+                                <a href="https://github.com/k-nithin-867417334" class="channel-item" target="_blank" rel="noopener">
+                                    <div class="channel-icon github"><i class="fa-brands fa-github"></i></div>
+                                    <div class="channel-info-details">
+                                        <span class="channel-label">GitHub Repositories</span>
+                                        <span class="channel-value">github.com/k-nithin-867417334</span>
+                                    </div>
+                                    <i class="fa-solid fa-arrow-up-right-from-square channel-arrow"></i>
+                                </a>
+                            </div>
+
+                            <div class="dev-tag-terminal">
+                                <span class="term-line">&gt; KNITHIN_PORTFOLIO v1.0.0</span>
+                                <span class="term-line">&gt; STATUS: STABLE</span>
+                                <span class="term-line">&gt; SECURE CONNECTION ON</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Form Validation -->
+                    <div class="contact-form-container" data-reveal="fade-left">
+                        <div class="form-card glass-card">
+                            <div class="form-header">
+                                <h3>Send Secure Message</h3>
+                                <span class="enc-label"><i class="fa-solid fa-lock"></i> SSL Encrypted</span>
+                            </div>
+
+                            <form id="portfolio-contact-form" class="contact-form" novalidate>
+                                <div class="form-group-row">
+                                    <div class="form-group">
+                                        <label for="form-name">Your Name <span class="req">*</span></label>
+                                        <div class="input-wrapper">
+                                            <i class="fa-solid fa-user input-icon"></i>
+                                            <input type="text" id="form-name" placeholder="John Doe" required>
+                                        </div>
+                                        <span class="err-msg" id="err-name">Please enter your name.</span>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label for="form-email">Your Email <span class="req">*</span></label>
+                                        <div class="input-wrapper">
+                                            <i class="fa-solid fa-envelope input-icon"></i>
+                                            <input type="email" id="form-email" placeholder="john@example.com" required>
+                                        </div>
+                                        <span class="err-msg" id="err-email">Please enter a valid email address.</span>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="form-subject">Subject</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-circle-info input-icon"></i>
+                                        <input type="text" id="form-subject" placeholder="Project Collaboration Opportunity">
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="form-message">Message <span class="req">*</span></label>
+                                    <div class="input-wrapper textarea-wrapper">
+                                        <i class="fa-solid fa-message input-icon text-area-icon"></i>
+                                        <textarea id="form-message" rows="5" placeholder="Tell me about your project detail specifications..." required></textarea>
+                                    </div>
+                                    <span class="err-msg" id="err-message">Please enter a message (minimum 10 characters).</span>
+                                </div>
+
+                                <button type="submit" id="form-submit-btn" class="btn-submit">
+                                    <span class="btn-text">Transmit Message</span>
+                                    <i class="fa-solid fa-paper-plane submit-arrow"></i>
+                                </button>
+                                
+                                <div id="form-terminal-output" class="terminal-notification hidden">
+                                    <p class="term-out-line success-color"></p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 8. PREMIUM FOOTER -->
+    <footer class="premium-footer">
+        <div class="footer-ambient-glow"></div>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">
+                    <span class="logo-symbol">&lt;</span>
+                    <span class="logo-name">NITHIN</span>
+                    <span class="logo-symbol">/&gt;</span>
+                </a>
+                <p class="footer-slogan">Pushing boundaries with premium visuals, responsive workflows, and elegant code structures.</p>
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>System</h4>
+                    <ul>
+                        <li><a href="#timeline">Timeline</a></li>
+                        <li><a href="#achievements">Achievements</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-socials">
+                <h4>Social Grid</h4>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/k-nithin-867417334" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/k-nithin-867417334" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; <span id="copyright-year">2026</span> K Nithin. All rights reserved. Designed for Premium Developer Impact.</p>
+                <div class="tech-spec-label">
+                    <span>HTML5</span> | <span>CSS3</span> | <span>ES6</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
